@@ -1,0 +1,106 @@
+{
+  "inhouse": {
+    "n_raw_rows": 150,
+    "n_dedup_seq_assay": 150,
+    "n_unique_seqs_total": 146,
+    "n_fixed_nat_db_mismatches": 17,
+    "by_modality_assay": {
+      "Miniprotein__technion_nanodsf": {
+        "n_rows": 52,
+        "n_clean_exact": 44,
+        "n_targets": 6,
+        "tm_min": 35.53,
+        "tm_median": 77.23,
+        "tm_max": 105.71,
+        "len_min": 60,
+        "len_max": 119
+      },
+      "Nanobody__genscript_dsf": {
+        "n_rows": 12,
+        "n_clean_exact": 12,
+        "n_targets": 1,
+        "tm_min": 46.95,
+        "tm_median": 54.05,
+        "tm_max": 71.4,
+        "len_min": 121,
+        "len_max": 121
+      },
+      "Nanobody__lab_tm_workbook": {
+        "n_rows": 82,
+        "n_clean_exact": 77,
+        "n_targets": 10,
+        "tm_min": 46.0,
+        "tm_median": 58.5,
+        "tm_max": 69.0,
+        "len_min": 110,
+        "len_max": 130
+      },
+      "Nanobody__technion_nanodsf": {
+        "n_rows": 4,
+        "n_clean_exact": 4,
+        "n_targets": 3,
+        "tm_min": 56.41,
+        "tm_median": 64.47,
+        "tm_max": 85.1,
+        "len_min": 111,
+        "len_max": 125
+      }
+    },
+    "bridge_controls": [
+      {
+        "canonical_id": "HSP70-BT-01D",
+        "modality": "Nanobody",
+        "target_code": "HSP-BT",
+        "measurements": {
+          "lab_tm_workbook": 55.0,
+          "technion_nanodsf": 85.1
+        }
+      },
+      {
+        "canonical_id": "CDA02D01-S",
+        "modality": "Nanobody",
+        "target_code": "CDA",
+        "measurements": {
+          "genscript_dsf": 68.65,
+          "lab_tm_workbook": 62.0,
+          "technion_nanodsf": 65.82
+        }
+      },
+      {
+        "canonical_id": "TRH-BT-01E",
+        "modality": "Nanobody",
+        "target_code": "TRH-BT",
+        "measurements": {
+          "lab_tm_workbook": 55.0,
+          "technion_nanodsf": 63.13
+        }
+      }
+    ]
+  },
+  "public": {
+    "public_nb_tm": {
+      "n_total": 764,
+      "n_overlap_inhouse": 0,
+      "n_clean": 759,
+      "tm_min": 26.64,
+      "tm_median": 67.0,
+      "tm_max": 98.23
+    },
+    "public_megascale_dg": {
+      "n_rows": 1239,
+      "n_wt_domains": 59,
+      "len_min": 32,
+      "len_max": 72,
+      "dg_min": -1.0,
+      "dg_median": 2.24,
+      "dg_max": 5.0
+    },
+    "public_meltome_short": {
+      "n_rows": 1371,
+      "len_min": 47,
+      "len_max": 160,
+      "tm_norm_min": 0.0,
+      "tm_norm_max": 0.988
+    }
+  }
+}

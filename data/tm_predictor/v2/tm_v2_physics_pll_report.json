@@ -1,0 +1,5960 @@
+{
+  "n_clean": 137,
+  "n_all": 150,
+  "zeroshot_clean": {
+    "v0 Baseline: TmProt (esm2_lora ZS)": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 118,
+        "fisher_z_spearman": -0.09065791485490027,
+        "weighted_spearman": -0.042201631852787067,
+        "precision_at_20": 0.26440677966101694,
+        "ci95_low": -0.446755663809051,
+        "ci95_high": 0.207357118543577,
+        "perm_p": 0.7991004497751124
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 80,
+        "fisher_z_spearman": -0.03774967678309351,
+        "weighted_spearman": -0.013316851427305348,
+        "precision_at_20": 0.325,
+        "ci95_low": -0.3812787596989809,
+        "ci95_high": 0.3428204788170795,
+        "perm_p": 0.6146926536731634
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 68,
+        "fisher_z_spearman": -0.08641630243039501,
+        "weighted_spearman": -0.057080360542714426,
+        "precision_at_20": 0.29411764705882354
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.23467636689334598,
+        "weighted_spearman": 0.234676366893346,
+        "precision_at_20": 0.5
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 38,
+        "fisher_z_spearman": -0.20004647930242106,
+        "weighted_spearman": -0.10301169590643275,
+        "precision_at_20": 0.1368421052631579,
+        "ci95_low": -0.8017838179133486,
+        "ci95_high": 0.4216771106659341,
+        "perm_p": 0.8650674662668666
+      },
+      "global": {
+        "all": {
+          "n": 137,
+          "pearson": 0.3938148259907641,
+          "spearman": 0.21444461148355498
+        },
+        "Nanobody": {
+          "n": 93,
+          "pearson": 0.05255677412674152,
+          "spearman": 0.0006579692505155421
+        },
+        "Miniprotein": {
+          "n": 44,
+          "pearson": -0.08436518325895578,
+          "spearman": -0.21762570928624242
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 7,
+          "spearman": -0.8928571428571429,
+          "pearson": -0.6232238479747967,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 5,
+          "spearman": -0.09999999999999999,
+          "pearson": -0.3415547989954784,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 26,
+          "spearman": 0.10905982905982906,
+          "pearson": 0.22119399126189906,
+          "precision_at_20": 0.2,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.234676366893346,
+          "pearson": 0.07742084172833474,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": -0.23941108077491685,
+          "pearson": -0.26266387101622285,
+          "precision_at_20": 0.25,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": -0.819688599970537,
+          "pearson": -0.7405284743370781,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.22754898976351917,
+          "pearson": 0.38426793089043937,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 12,
+          "spearman": 0.2522524817198864,
+          "pearson": 0.1620093073199471,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 12,
+          "spearman": 0.09171204211365845,
+          "pearson": 0.3607738544010853,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 10,
+          "spearman": -0.012307750569371362,
+          "pearson": -0.11165034829142405,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    },
+    "v0 Baseline: NanoMelt (VHH-only ZS)": {
+      "overall": {
+        "n_groups": 7,
+        "n_samples": 80,
+        "fisher_z_spearman": 0.225417307409717,
+        "weighted_spearman": 0.19986432494179115,
+        "precision_at_20": 0.1125,
+        "ci95_low": -0.2001063618228025,
+        "ci95_high": 0.4990098884485251,
+        "perm_p": 0.04047976011994003
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 80,
+        "fisher_z_spearman": 0.225417307409717,
+        "weighted_spearman": 0.19986432494179115,
+        "precision_at_20": 0.1125,
+        "ci95_low": -0.16731895930720847,
+        "ci95_high": 0.5187277594238956,
+        "perm_p": 0.04047976011994003
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 68,
+        "fisher_z_spearman": 0.2507652400069922,
+        "weighted_spearman": 0.22155983929803486,
+        "precision_at_20": 0.1323529411764706
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.07692307692307691,
+        "weighted_spearman": 0.07692307692307693,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 0,
+        "n_samples": 0,
+        "fisher_z_spearman": NaN,
+        "weighted_spearman": NaN,
+        "precision_at_20": NaN,
+        "ci95_low": NaN,
+        "ci95_high": NaN,
+        "perm_p": NaN
+      },
+      "global": {
+        "all": {
+          "n": 93,
+          "pearson": -0.048406330222117114,
+          "spearman": 0.057302798034324025
+        },
+        "Nanobody": {
+          "n": 93,
+          "pearson": -0.048406330222117114,
+          "spearman": 0.057302798034324025
+        }
+      },
+      "per_group": {
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.07692307692307693,
+          "pearson": -0.33209412039632347,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": 0.5883746216705562,
+          "pearson": 0.47602963772618906,
+          "precision_at_20": 0.25,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": -0.33394720739540396,
+          "pearson": -0.6565359931908518,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": -0.10778636357219329,
+          "pearson": -0.13181978149681228,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 12,
+          "spearman": 0.6086025894730958,
+          "pearson": 0.522157735557183,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 12,
+          "spearman": 0.36268504983005934,
+          "pearson": 0.5351712413568248,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 10,
+          "spearman": -0.5490900879832649,
+          "pearson": -0.8889493915743953,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    },
+    "v2-ZS-Seq: Universal 4-Expert (PLL+ThermoMPNN)": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 118,
+        "fisher_z_spearman": 0.2668529152774703,
+        "weighted_spearman": 0.23598252785566162,
+        "precision_at_20": 0.2661016949152542,
+        "ci95_low": -0.07246284534221709,
+        "ci95_high": 0.5344329421335431,
+        "perm_p": 0.00849575212393803
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 80,
+        "fisher_z_spearman": 0.2681177700498144,
+        "weighted_spearman": 0.22576867303154535,
+        "precision_at_20": 0.2625,
+        "ci95_low": -0.07332719131546346,
+        "ci95_high": 0.6184833094033654,
+        "perm_p": 0.02048975512243878
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 68,
+        "fisher_z_spearman": 0.2922306041587828,
+        "weighted_spearman": 0.24339712252991344,
+        "precision_at_20": 0.3088235294117647
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.1258741258741259,
+        "weighted_spearman": 0.1258741258741259,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 38,
+        "fisher_z_spearman": 0.26418706042057316,
+        "weighted_spearman": 0.25748538011695904,
+        "precision_at_20": 0.2736842105263158,
+        "ci95_low": -0.4380142518053566,
+        "ci95_high": 0.7177942655939625,
+        "perm_p": 0.0769615192403798
+      },
+      "global": {
+        "all": {
+          "n": 137,
+          "pearson": 0.09697024566611609,
+          "spearman": 0.06733850612543138
+        },
+        "Nanobody": {
+          "n": 93,
+          "pearson": 0.06778889090335992,
+          "spearman": 0.03267017002955735
+        },
+        "Miniprotein": {
+          "n": 44,
+          "pearson": 0.17390839079043716,
+          "spearman": 0.1689922480620155
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 7,
+          "spearman": 0.21428571428571433,
+          "pearson": 0.16471158596701374,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 5,
+          "spearman": -0.39999999999999997,
+          "pearson": -0.445004191984287,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 26,
+          "spearman": 0.39555555555555555,
+          "pearson": 0.45280724717507725,
+          "precision_at_20": 0.4,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.1258741258741259,
+          "pearson": -0.013600221255316245,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": -0.023414137704476562,
+          "pearson": -0.0874963409849228,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": -0.09107651110783746,
+          "pearson": -0.04774503891578939,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.16766767666785626,
+          "pearson": 0.45607353017412877,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 12,
+          "spearman": 0.6537247413585788,
+          "pearson": 0.48497211565930637,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 12,
+          "spearman": 0.7288913137361387,
+          "pearson": 0.8142687846837025,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 10,
+          "spearman": -0.03669879217087869,
+          "pearson": 0.2690975153540165,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    },
+    "v2-ZS-SeqOnly: Modality-Aware PLL+MegaScale+NM": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 118,
+        "fisher_z_spearman": 0.34657324358032554,
+        "weighted_spearman": 0.3250480067129388,
+        "precision_at_20": 0.21525423728813559,
+        "ci95_low": 0.0528848745821939,
+        "ci95_high": 0.6191013694630766,
+        "perm_p": 0.0009995002498750624
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 80,
+        "fisher_z_spearman": 0.3530718456681267,
+        "weighted_spearman": 0.32366803212380707,
+        "precision_at_20": 0.1875,
+        "ci95_low": 0.00045183820461172793,
+        "ci95_high": 0.6703327070025941,
+        "perm_p": 0.0034982508745627187
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 68,
+        "fisher_z_spearman": 0.3620999195071862,
+        "weighted_spearman": 0.32772133766930817,
+        "precision_at_20": 0.22058823529411764
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.30069930069930073,
+        "weighted_spearman": 0.30069930069930073,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 38,
+        "fisher_z_spearman": 0.33278322855292225,
+        "weighted_spearman": 0.327953216374269,
+        "precision_at_20": 0.2736842105263158,
+        "ci95_low": -0.2615457697470465,
+        "ci95_high": 0.7858328241548009,
+        "perm_p": 0.03298350824587706
+      },
+      "global": {
+        "all": {
+          "n": 137,
+          "pearson": 0.1110445790534731,
+          "spearman": 0.046574134786957856
+        },
+        "Nanobody": {
+          "n": 93,
+          "pearson": 0.07599264906170261,
+          "spearman": 0.08371154758514202
+        },
+        "Miniprotein": {
+          "n": 44,
+          "pearson": 0.18520588011747874,
+          "spearman": 0.15743481324876674
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 7,
+          "spearman": 0.28571428571428575,
+          "pearson": -0.12640906744415245,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 5,
+          "spearman": 0.0,
+          "pearson": -0.2664965640686464,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 26,
+          "spearman": 0.40239316239316236,
+          "pearson": 0.43825395250339133,
+          "precision_at_20": 0.4,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.30069930069930073,
+          "pearson": -0.14021731078170604,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": 0.29909672680557153,
+          "pearson": 0.2604000784546927,
+          "precision_at_20": 0.25,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": -0.21251185925162072,
+          "pearson": 0.020689151716507766,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.05988131309566294,
+          "pearson": 0.46622080271597316,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 12,
+          "spearman": 0.7212289266075627,
+          "pearson": 0.5554208285925016,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 12,
+          "spearman": 0.5915639647713589,
+          "pearson": 0.6810311699195738,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 10,
+          "spearman": 0.1345622379598885,
+          "pearson": -0.31387699504509564,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    },
+    "v2-ZS-3D+PLL: Modality-Aware Physics (no NanoMelt)": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 118,
+        "fisher_z_spearman": 0.358921514659364,
+        "weighted_spearman": 0.3289628643701365,
+        "precision_at_20": 0.21525423728813559,
+        "ci95_low": 0.06569046292546389,
+        "ci95_high": 0.6367280243161019,
+        "perm_p": 0.0014992503748125937
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 80,
+        "fisher_z_spearman": 0.34865253524323253,
+        "weighted_spearman": 0.31149800272372913,
+        "precision_at_20": 0.1875,
+        "ci95_low": 0.01067348122088904,
+        "ci95_high": 0.6498595933239416,
+        "perm_p": 0.0034982508745627187
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 68,
+        "fisher_z_spearman": 0.37515064252029007,
+        "weighted_spearman": 0.33314861694358916,
+        "precision_at_20": 0.22058823529411764
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.1888111888111888,
+        "weighted_spearman": 0.18881118881118883,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 38,
+        "fisher_z_spearman": 0.38025674552294614,
+        "weighted_spearman": 0.3657309941520468,
+        "precision_at_20": 0.2736842105263158,
+        "ci95_low": -0.2558414408035334,
+        "ci95_high": 0.8488261520165215,
+        "perm_p": 0.01899050474762619
+      },
+      "global": {
+        "all": {
+          "n": 137,
+          "pearson": 0.10193467859746246,
+          "spearman": 0.07047411191029974
+        },
+        "Nanobody": {
+          "n": 93,
+          "pearson": 0.07019262557568007,
+          "spearman": 0.03363410394045884
+        },
+        "Miniprotein": {
+          "n": 44,
+          "pearson": 0.19132788502269596,
+          "spearman": 0.25172656800563775
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 7,
+          "spearman": 0.3571428571428572,
+          "pearson": 0.10543993003819775,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 5,
+          "spearman": -0.3,
+          "pearson": -0.5495990768770194,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 26,
+          "spearman": 0.49606837606837606,
+          "pearson": 0.5296235637526541,
+          "precision_at_20": 0.4,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.18881118881118883,
+          "pearson": -0.1696579791180378,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": 0.32402145403936916,
+          "pearson": 0.19678337833228066,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": 0.09107651110783746,
+          "pearson": 0.2642009647768076,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.05988131309566294,
+          "pearson": 0.46931577812014497,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 12,
+          "spearman": 0.7496517414492399,
+          "pearson": 0.5480652524877768,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 12,
+          "spearman": 0.6197336773795189,
+          "pearson": 0.7742117111844483,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 10,
+          "spearman": -0.12844577259807538,
+          "pearson": -0.13742728488614986,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    },
+    "v2-ZS-3D+PLL+NM: Modality-Aware Physics + NanoMelt": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 118,
+        "fisher_z_spearman": 0.34204166348463416,
+        "weighted_spearman": 0.3113272625548039,
+        "precision_at_20": 0.21525423728813559,
+        "ci95_low": -0.004012260218343674,
+        "ci95_high": 0.6221265878270639,
+        "perm_p": 0.001999000499750125
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 80,
+        "fisher_z_spearman": 0.32347499145220465,
+        "weighted_spearman": 0.28548549004611345,
+        "precision_at_20": 0.1875,
+        "ci95_low": -0.10034579999961435,
+        "ci95_high": 0.6373957281551561,
+        "perm_p": 0.00399800099950025
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 68,
+        "fisher_z_spearman": 0.34384143830610286,
+        "weighted_spearman": 0.3000775407370977,
+        "precision_at_20": 0.22058823529411764
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.20279720279720284,
+        "weighted_spearman": 0.2027972027972028,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 38,
+        "fisher_z_spearman": 0.38025674552294614,
+        "weighted_spearman": 0.3657309941520468,
+        "precision_at_20": 0.2736842105263158,
+        "ci95_low": -0.2558414408035334,
+        "ci95_high": 0.8488261520165215,
+        "perm_p": 0.01899050474762619
+      },
+      "global": {
+        "all": {
+          "n": 137,
+          "pearson": 0.09505167952190476,
+          "spearman": 0.0733436968931629
+        },
+        "Nanobody": {
+          "n": 93,
+          "pearson": 0.05038819850290819,
+          "spearman": 0.036481791407417696
+        },
+        "Miniprotein": {
+          "n": 44,
+          "pearson": 0.19132788502269596,
+          "spearman": 0.25172656800563775
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 7,
+          "spearman": 0.3571428571428572,
+          "pearson": 0.10543993003819775,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 5,
+          "spearman": -0.3,
+          "pearson": -0.5495990768770194,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 26,
+          "spearman": 0.49606837606837606,
+          "pearson": 0.5296235637526541,
+          "precision_at_20": 0.4,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.2027972027972028,
+          "pearson": -0.21129220929668716,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": 0.3950191619174594,
+          "pearson": 0.2900963619593909,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": -0.09107651110783746,
+          "pearson": 0.10258744478469037,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.03592878785739777,
+          "pearson": 0.4374441802518763,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 12,
+          "spearman": 0.7496517414492399,
+          "pearson": 0.5600046982603399,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 12,
+          "spearman": 0.5739578943912589,
+          "pearson": 0.7482078387128325,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 10,
+          "spearman": -0.3119397334524688,
+          "pearson": -0.4444484482816816,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    }
+  },
+  "meta_cv_clean": {
+    "v1: esmc_300m Direct L2 Pairwise (mean-pool)": {
+      "loto": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.2179571258667414,
+          "weighted_spearman": 0.20115806487896615,
+          "precision_at_20": 0.2728813559322034,
+          "ci95_low": -0.017108998138044403,
+          "ci95_high": 0.5138611281055241,
+          "perm_p": 0.022488755622188907
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.18667318877030356,
+          "weighted_spearman": 0.17912481236314176,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.11816445566702367,
+          "ci95_high": 0.5122513080855624,
+          "perm_p": 0.08695652173913043
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.18257137480700059,
+          "weighted_spearman": 0.17371327164071793,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.20979020979020982,
+          "weighted_spearman": 0.20979020979020982,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.28230869612146947,
+          "weighted_spearman": 0.2475438596491228,
+          "precision_at_20": 0.4526315789473684,
+          "ci95_low": -0.18349207632749423,
+          "ci95_high": 0.7980879548070937,
+          "perm_p": 0.07496251874062969
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.03038285057570941,
+            "spearman": 0.03010021845512281
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": -0.07803104928619208,
+            "spearman": -0.14819449348941952
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.14748962589751033,
+            "spearman": 0.20521494009866098
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.3571428571428572,
+            "pearson": 0.2523454056793785,
+            "precision_at_20": 1.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": 0.7999999999999999,
+            "pearson": 0.5591696946201048,
+            "precision_at_20": 1.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.11179487179487178,
+            "pearson": 0.05023853223907119,
+            "precision_at_20": 0.2,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.20979020979020982,
+            "pearson": 0.26820670194328516,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.23791785086806827,
+            "pearson": 0.1751755633400668,
+            "precision_at_20": 0.25,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.4553825555391872,
+            "pearson": 0.5518997989051064,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.5868368683374969,
+            "pearson": 0.649792086303149,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.19895970389174136,
+            "pearson": 0.26628171621615915,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.12676370673671977,
+            "pearson": -0.10625538895674759,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.428152575326918,
+            "pearson": -0.8618831439599962,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "cluster_disjoint": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.2806519433070236,
+          "weighted_spearman": 0.2635324150798973,
+          "precision_at_20": 0.28135593220338984,
+          "ci95_low": 0.05636554052614892,
+          "ci95_high": 0.598697467794155,
+          "perm_p": 0.005997001499250375
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.2408291138783086,
+          "weighted_spearman": 0.2272936455761818,
+          "precision_at_20": 0.2625,
+          "ci95_low": -0.037052392728438584,
+          "ci95_high": 0.6026343637110599,
+          "perm_p": 0.031984007996002
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.26402078066701773,
+          "weighted_spearman": 0.24889338804931302,
+          "precision_at_20": 0.3088235294117647
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.10489510489510491,
+          "weighted_spearman": 0.10489510489510491,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.36128163435132293,
+          "weighted_spearman": 0.3398245614035088,
+          "precision_at_20": 0.32105263157894737,
+          "ci95_low": -0.07067271135302608,
+          "ci95_high": 0.8549980631466462,
+          "perm_p": 0.030984507746126936
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.11933106478844557,
+            "spearman": 0.11299046423099428
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": -0.027781538768133333,
+            "spearman": -0.010852685171108961
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.22017930617416845,
+            "spearman": 0.22114164904862582
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.5714285714285715,
+            "pearson": 0.5750517098459708,
+            "precision_at_20": 1.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": 0.7,
+            "pearson": 0.8914443546316303,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.20820512820512818,
+            "pearson": 0.21996765492785245,
+            "precision_at_20": 0.2,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.10489510489510491,
+            "pearson": 0.04362005163602427,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.21072723934028906,
+            "pearson": 0.17065281149397715,
+            "precision_at_20": 0.25,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.4553825555391872,
+            "pearson": 0.4344009066859286,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.467074242146171,
+            "pearson": 0.5116097647914122,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.2735695928511444,
+            "pearson": 0.32638321755603844,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.588042750695339,
+            "pearson": 0.6341835153898453,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.40980317924147863,
+            "pearson": -0.8421802480528743,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "loo_seq": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.3813534278688019,
+          "weighted_spearman": 0.330398139954614,
+          "precision_at_20": 0.20508474576271185,
+          "ci95_low": 0.14960011524241026,
+          "ci95_high": 0.6363961791101501,
+          "perm_p": 0.0009995002498750624
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.3339551774469583,
+          "weighted_spearman": 0.2796150342108335,
+          "precision_at_20": 0.175,
+          "ci95_low": 0.035453794726756846,
+          "ci95_high": 0.5969271384850833,
+          "perm_p": 0.005997001499250375
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.403970610676443,
+          "weighted_spearman": 0.34870382469888267,
+          "precision_at_20": 0.20588235294117646
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": -0.11188811188811187,
+          "weighted_spearman": -0.11188811188811189,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.47468728909093644,
+          "weighted_spearman": 0.43730994152046776,
+          "precision_at_20": 0.26842105263157895,
+          "ci95_low": 0.02171475521749211,
+          "ci95_high": 0.8606297296868292,
+          "perm_p": 0.009995002498750625
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.12864566888486945,
+            "spearman": 0.17980532345475073
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.1927377067373571,
+            "spearman": 0.15008228618727792
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.30737539670629027,
+            "spearman": 0.3775898520084567
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.7142857142857144,
+            "pearson": 0.3764118663142494,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": 0.7999999999999999,
+            "pearson": 0.5446979296645735,
+            "precision_at_20": 1.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.29299145299145296,
+            "pearson": 0.2983841693920062,
+            "precision_at_20": 0.2,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": -0.11188811188811189,
+            "pearson": -0.12879645192367234,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.7719112494830659,
+            "pearson": 0.7015124444762852,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.4553825555391872,
+            "pearson": 0.547697143077655,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.20359646452525404,
+            "pearson": 0.39739452047458484,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.24869962986467672,
+            "pearson": 0.09836162627546051,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.31690926684179943,
+            "pearson": 0.49162725068864327,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.2874738720052164,
+            "pearson": -0.4925756254576759,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      }
+    },
+    "v1: esmc_600m Direct L2 Pairwise (mean-pool)": {
+      "loto": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.21357522897044875,
+          "weighted_spearman": 0.2045266586298059,
+          "precision_at_20": 0.20677966101694914,
+          "ci95_low": -0.08212687525702461,
+          "ci95_high": 0.5115131096197173,
+          "perm_p": 0.022988505747126436
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.24937563394925674,
+          "weighted_spearman": 0.23964904370118592,
+          "precision_at_20": 0.175,
+          "ci95_low": -0.03951629239908149,
+          "ci95_high": 0.5806352138616531,
+          "perm_p": 0.037481259370314844
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.21726868834486565,
+          "weighted_spearman": 0.20789644795779175,
+          "precision_at_20": 0.20588235294117646
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.4195804195804197,
+          "weighted_spearman": 0.41958041958041964,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.1364115014335265,
+          "weighted_spearman": 0.13058479532163741,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.5076872882438933,
+          "ci95_high": 0.6763681895436726,
+          "perm_p": 0.2608695652173913
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.2634477034519739,
+            "spearman": 0.12458747473278159
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.13365903019708672,
+            "spearman": 0.09679111584289089
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.03465053454393823,
+            "spearman": 0.016913319238900635
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.0,
+            "pearson": 0.23275176285772078,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": 0.49999999999999994,
+            "pearson": 0.25567250307231604,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.0947008547008547,
+            "pearson": 0.05356520443234878,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.41958041958041964,
+            "pearson": 0.37009346433322865,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.27794847339507656,
+            "pearson": 0.2570390850496682,
+            "precision_at_20": 0.25,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.5768179036829705,
+            "pearson": 0.6828194640863625,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.29940656547831473,
+            "pearson": 0.43892540474613684,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.34107377810012807,
+            "pearson": 0.3103999941824861,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": -0.1091576363566198,
+            "pearson": -0.3743715952173619,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.006116465361813115,
+            "pearson": -0.2432255713832154,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "cluster_disjoint": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.22550590330162232,
+          "weighted_spearman": 0.20240780796461605,
+          "precision_at_20": 0.24745762711864405,
+          "ci95_low": -0.022244468228694952,
+          "ci95_high": 0.5416405007690012,
+          "perm_p": 0.01999000499750125
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.21539369797315866,
+          "weighted_spearman": 0.2044404056366976,
+          "precision_at_20": 0.3,
+          "ci95_low": -0.09551223748192526,
+          "ci95_high": 0.5829315724896325,
+          "perm_p": 0.05747126436781609
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.22967793837960293,
+          "weighted_spearman": 0.21707098318426785,
+          "precision_at_20": 0.35294117647058826
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.13286713286713286,
+          "weighted_spearman": 0.1328671328671329,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.2466343901648904,
+          "weighted_spearman": 0.19812865497076024,
+          "precision_at_20": 0.1368421052631579,
+          "ci95_low": -0.21691404197431696,
+          "ci95_high": 0.7413989743600611,
+          "perm_p": 0.09745127436281859
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.21429069601753556,
+            "spearman": 0.15391757329162864
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.1142802288673501,
+            "spearman": 0.08933625043388228
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.015828726289626897,
+            "spearman": 0.029598308668076105
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.5714285714285715,
+            "pearson": 0.6312453568023825,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": 0.7999999999999999,
+            "pearson": 0.6535276394935753,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": -0.01811965811965812,
+            "pearson": -0.06505155926764275,
+            "precision_at_20": 0.2,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.1328671328671329,
+            "pearson": 0.20750575194184237,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.506047492322558,
+            "pearson": 0.37355480117277745,
+            "precision_at_20": 0.75,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": -0.4553825555391872,
+            "pearson": -0.31897933491880687,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.26347777762091695,
+            "pearson": 0.4304148098296689,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.3979194077834827,
+            "pearson": 0.34482883388796015,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.0,
+            "pearson": 0.04506416952291314,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": 0.04893172289450492,
+            "pearson": -0.11509165214766784,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "loo_seq": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.30467538227745095,
+          "weighted_spearman": 0.26795090437559693,
+          "precision_at_20": 0.24745762711864405,
+          "ci95_low": 0.02681604623057038,
+          "ci95_high": 0.6002414331724405,
+          "perm_p": 0.001999000499750125
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.3090080765046714,
+          "weighted_spearman": 0.2588109172873388,
+          "precision_at_20": 0.3,
+          "ci95_low": 0.026963206227854745,
+          "ci95_high": 0.6521729031372544,
+          "perm_p": 0.009495252373813094
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.3837532164561977,
+          "weighted_spearman": 0.33286681342730934,
+          "precision_at_20": 0.35294117647058826
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": -0.1608391608391609,
+          "weighted_spearman": -0.16083916083916086,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.29551275798596893,
+          "weighted_spearman": 0.2871929824561404,
+          "precision_at_20": 0.1368421052631579,
+          "ci95_low": -0.29484232773456126,
+          "ci95_high": 0.7363295956629057,
+          "perm_p": 0.06796601699150424
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.32347860755203495,
+            "spearman": 0.27862124124277393
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.18679223329947478,
+            "spearman": 0.16190083573787276
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.12440807293992075,
+            "spearman": 0.1037350246652572
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.3571428571428572,
+            "pearson": 0.4477906348139062,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": 0.6,
+            "pearson": 0.2325035817573858,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.20820512820512818,
+            "pearson": 0.2515572615542736,
+            "precision_at_20": 0.2,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": -0.16083916083916086,
+            "pearson": -0.05457341736952703,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.740944164131984,
+            "pearson": 0.6074564095702473,
+            "precision_at_20": 0.75,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.5768179036829705,
+            "pearson": 0.679272300567955,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.03592878785739777,
+            "pearson": 0.20069129521521895,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.21672396316778972,
+            "pearson": 0.08803358776490526,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": -0.14789099119283972,
+            "pearson": -0.25546143377365493,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": 0.324172664176095,
+            "pearson": 0.454455015534869,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      }
+    },
+    "v2-ZS: 3D Physics + PLL + NanoMelt (0 params!)": {
+      "loto": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.34204166348463416,
+          "weighted_spearman": 0.3113272625548039,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.004012260218343674,
+          "ci95_high": 0.6221265878270639,
+          "perm_p": 0.001999000499750125
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.32347499145220465,
+          "weighted_spearman": 0.28548549004611345,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.10034579999961435,
+          "ci95_high": 0.6373957281551561,
+          "perm_p": 0.00399800099950025
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.34384143830610286,
+          "weighted_spearman": 0.3000775407370977,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.20279720279720284,
+          "weighted_spearman": 0.2027972027972028,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.38025674552294614,
+          "weighted_spearman": 0.3657309941520468,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.2558414408035334,
+          "ci95_high": 0.8488261520165215,
+          "perm_p": 0.01899050474762619
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.09505167952190476,
+            "spearman": 0.0733436968931629
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.05038819850290819,
+            "spearman": 0.036481791407417696
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.19132788502269596,
+            "spearman": 0.25172656800563775
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.3571428571428572,
+            "pearson": 0.10543993003819775,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.5495990768770194,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.49606837606837606,
+            "pearson": 0.5296235637526541,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.2027972027972028,
+            "pearson": -0.21129220929668716,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.3950191619174594,
+            "pearson": 0.2900963619593909,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": -0.09107651110783746,
+            "pearson": 0.10258744478469037,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.03592878785739777,
+            "pearson": 0.4374441802518763,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7496517414492399,
+            "pearson": 0.5600046982603399,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5739578943912589,
+            "pearson": 0.7482078387128325,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.3119397334524688,
+            "pearson": -0.4444484482816816,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "cluster_disjoint": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.34204166348463416,
+          "weighted_spearman": 0.3113272625548039,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.004012260218343674,
+          "ci95_high": 0.6221265878270639,
+          "perm_p": 0.001999000499750125
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.32347499145220465,
+          "weighted_spearman": 0.28548549004611345,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.10034579999961435,
+          "ci95_high": 0.6373957281551561,
+          "perm_p": 0.00399800099950025
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.34384143830610286,
+          "weighted_spearman": 0.3000775407370977,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.20279720279720284,
+          "weighted_spearman": 0.2027972027972028,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.38025674552294614,
+          "weighted_spearman": 0.3657309941520468,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.2558414408035334,
+          "ci95_high": 0.8488261520165215,
+          "perm_p": 0.01899050474762619
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.09505167952190476,
+            "spearman": 0.0733436968931629
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.05038819850290819,
+            "spearman": 0.036481791407417696
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.19132788502269596,
+            "spearman": 0.25172656800563775
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.3571428571428572,
+            "pearson": 0.10543993003819775,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.5495990768770194,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.49606837606837606,
+            "pearson": 0.5296235637526541,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.2027972027972028,
+            "pearson": -0.21129220929668716,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.3950191619174594,
+            "pearson": 0.2900963619593909,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": -0.09107651110783746,
+            "pearson": 0.10258744478469037,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.03592878785739777,
+            "pearson": 0.4374441802518763,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7496517414492399,
+            "pearson": 0.5600046982603399,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5739578943912589,
+            "pearson": 0.7482078387128325,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.3119397334524688,
+            "pearson": -0.4444484482816816,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "loo_seq": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.34204166348463416,
+          "weighted_spearman": 0.3113272625548039,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.004012260218343674,
+          "ci95_high": 0.6221265878270639,
+          "perm_p": 0.001999000499750125
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.32347499145220465,
+          "weighted_spearman": 0.28548549004611345,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.10034579999961435,
+          "ci95_high": 0.6373957281551561,
+          "perm_p": 0.00399800099950025
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.34384143830610286,
+          "weighted_spearman": 0.3000775407370977,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.20279720279720284,
+          "weighted_spearman": 0.2027972027972028,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.38025674552294614,
+          "weighted_spearman": 0.3657309941520468,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.2558414408035334,
+          "ci95_high": 0.8488261520165215,
+          "perm_p": 0.01899050474762619
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.09505167952190476,
+            "spearman": 0.0733436968931629
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.05038819850290819,
+            "spearman": 0.036481791407417696
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.19132788502269596,
+            "spearman": 0.25172656800563775
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.3571428571428572,
+            "pearson": 0.10543993003819775,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.5495990768770194,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.49606837606837606,
+            "pearson": 0.5296235637526541,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.2027972027972028,
+            "pearson": -0.21129220929668716,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.3950191619174594,
+            "pearson": 0.2900963619593909,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": -0.09107651110783746,
+            "pearson": 0.10258744478469037,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.03592878785739777,
+            "pearson": 0.4374441802518763,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7496517414492399,
+            "pearson": 0.5600046982603399,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5739578943912589,
+            "pearson": 0.7482078387128325,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.3119397334524688,
+            "pearson": -0.4444484482816816,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      }
+    },
+    "v2-Meta-SeqOnly: NNLS (PLL+MegaScale+NM)": {
+      "loto": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.26128535319264284,
+          "weighted_spearman": 0.23748915989924788,
+          "precision_at_20": 0.17288135593220338,
+          "ci95_low": -0.034757392922267726,
+          "ci95_high": 0.5462519070079136,
+          "perm_p": 0.0069965017491254375
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.2875386592434762,
+          "weighted_spearman": 0.2541576219625017,
+          "precision_at_20": 0.125,
+          "ci95_low": -0.059989436870042205,
+          "ci95_high": 0.5839543966213501,
+          "perm_p": 0.01699150424787606
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.2937753324421367,
+          "weighted_spearman": 0.254582804941487,
+          "precision_at_20": 0.14705882352941177
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.2517482517482518,
+          "weighted_spearman": 0.2517482517482518,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.20477502428947944,
+          "weighted_spearman": 0.20239766081871344,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.4371597991921866,
+          "ci95_high": 0.7504862662124423,
+          "perm_p": 0.13693153423288357
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.1781610248900042,
+            "spearman": 0.07215757063499001
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.06483796705362924,
+            "spearman": 0.06303031078441987
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.21177731989002072,
+            "spearman": 0.11388301620859761
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.28571428571428575,
+            "pearson": -0.10685004797838069,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.2606723647909441,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.27658119658119656,
+            "pearson": 0.39707850556385815,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.2517482517482518,
+            "pearson": -0.09175424775058637,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.08232712934799823,
+            "pearson": 0.07152794335123203,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": -0.21251185925162072,
+            "pearson": 0.10733979777472953,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.10778636357219329,
+            "pearson": 0.47312815038021266,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7176760747523528,
+            "pearson": 0.5396054806025553,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5915639647713589,
+            "pearson": 0.6934056213958869,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": 0.03669879217087869,
+            "pearson": -0.3460687068590203,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "cluster_disjoint": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.31261837031412126,
+          "weighted_spearman": 0.2852798737660005,
+          "precision_at_20": 0.1288135593220339,
+          "ci95_low": 0.05396060307774506,
+          "ci95_high": 0.6284519324111705,
+          "perm_p": 0.0014992503748125937
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.3171660282931173,
+          "weighted_spearman": 0.2783155915826286,
+          "precision_at_20": 0.125,
+          "ci95_low": 0.03376265181436324,
+          "ci95_high": 0.6351298631730279,
+          "perm_p": 0.009495252373813094
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.32606164616419836,
+          "weighted_spearman": 0.28053582555586903,
+          "precision_at_20": 0.14705882352941177
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.2657342657342658,
+          "weighted_spearman": 0.2657342657342658,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.30299756012911366,
+          "weighted_spearman": 0.29994152046783623,
+          "precision_at_20": 0.1368421052631579,
+          "ci95_low": -0.31488189258446464,
+          "ci95_high": 0.8180451847406057,
+          "perm_p": 0.050974512743628186
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.09610228704647163,
+            "spearman": 0.029158158882013827
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.035088898426977766,
+            "spearman": 0.040570203597513475
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.1660199933983191,
+            "spearman": 0.116138125440451
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.3571428571428572,
+            "pearson": -0.19417962112342774,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": 0.0,
+            "pearson": -0.18310535109050083,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.34222222222222215,
+            "pearson": 0.4092339559515645,
+            "precision_at_20": 0.2,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.2657342657342658,
+            "pearson": -0.10123861710432053,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.00906353717592641,
+            "pearson": 0.020408274312357536,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.09107651110783746,
+            "pearson": 0.24457933536192442,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.22754898976351917,
+            "pearson": 0.455124854739432,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.760310297014869,
+            "pearson": 0.5252909606657518,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5915639647713589,
+            "pearson": 0.7345679527324074,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": 0.03058232680906557,
+            "pearson": -0.41722612700575934,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "loo_seq": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.31494740251536546,
+          "weighted_spearman": 0.2923215169103736,
+          "precision_at_20": 0.2576271186440678,
+          "ci95_low": 0.014269365359109224,
+          "ci95_high": 0.5795738336802213,
+          "perm_p": 0.0014992503748125937
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.33154796265394615,
+          "weighted_spearman": 0.30147979299835664,
+          "precision_at_20": 0.25,
+          "ci95_low": -0.0029255404670557794,
+          "ci95_high": 0.6197461780748252,
+          "perm_p": 0.005997001499250375
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.34402442341586575,
+          "weighted_spearman": 0.3090218872790209,
+          "precision_at_20": 0.29411764705882354
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.2587412587412588,
+          "weighted_spearman": 0.25874125874125875,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.2793715748097469,
+          "weighted_spearman": 0.2730409356725146,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.34146583254228946,
+          "ci95_high": 0.774061604228929,
+          "perm_p": 0.06896551724137931
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.11437489667360508,
+            "spearman": 0.047510427364767564
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.08557961126246423,
+            "spearman": 0.08762057788755534
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.1812900445408904,
+            "spearman": 0.13854827343199436
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.28571428571428575,
+            "pearson": -0.1305117328105592,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.2656687107949268,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.37982905982905973,
+            "pearson": 0.41063734873768515,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.25874125874125875,
+            "pearson": -0.13195829165716935,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.13897423669753828,
+            "pearson": 0.12007005004931189,
+            "precision_at_20": 0.25,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": -0.21251185925162072,
+            "pearson": 0.12207142202485584,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.10778636357219329,
+            "pearson": 0.47315065532151684,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7176760747523528,
+            "pearson": 0.5236209350035493,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5915639647713589,
+            "pearson": 0.6864818191335639,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": 0.2935903373670295,
+            "pearson": 0.07380768531444576,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      }
+    },
+    "v2-Meta-3D+PLL: NNLS (no NanoMelt)": {
+      "loto": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.2695352517342641,
+          "weighted_spearman": 0.237666321107804,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.06076338208371414,
+          "ci95_high": 0.5448922594664262,
+          "perm_p": 0.005497251374312844
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.3028356652953137,
+          "weighted_spearman": 0.2582522680784553,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.0658429423869197,
+          "ci95_high": 0.5852121765712401,
+          "perm_p": 0.010494752623688156
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.32674349947675563,
+          "weighted_spearman": 0.27544281641480145,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1608391608391609,
+          "weighted_spearman": 0.16083916083916086,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.19736760393418,
+          "weighted_spearman": 0.19432748538011696,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.4481249103548577,
+          "ci95_high": 0.760294508581728,
+          "perm_p": 0.14442778610694654
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.1410318984848716,
+            "spearman": 0.03226356817998615
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.04652852669523341,
+            "spearman": -0.004641506343783321
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.14960773691291063,
+            "spearman": 0.14559548978153627
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.14285714285714288,
+            "pearson": -0.020944638973809847,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.5435031316850716,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.30324786324786324,
+            "pearson": 0.37299560184942704,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.16083916083916086,
+            "pearson": -0.2518643861674375,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.12915540475695136,
+            "pearson": 0.06601838789193795,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.09107651110783746,
+            "pearson": 0.29775275068205126,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.05988131309566294,
+            "pearson": 0.4564492380151957,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7709688525804979,
+            "pearson": 0.5263626275734858,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.6267761055315589,
+            "pearson": 0.7570477942544559,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.1651445647689541,
+            "pearson": -0.20231882206109222,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "cluster_disjoint": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.28348197539793446,
+          "weighted_spearman": 0.25551622666172125,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.03640799307087831,
+          "ci95_high": 0.5650659610117106,
+          "perm_p": 0.00399800099950025
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.2982896281822093,
+          "weighted_spearman": 0.26012254543714997,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.0254879798034906,
+          "ci95_high": 0.6088848935630876,
+          "perm_p": 0.01249375312343828
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.32034401881480234,
+          "weighted_spearman": 0.27640908266155856,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1678321678321678,
+          "weighted_spearman": 0.16783216783216784,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.2518693103007264,
+          "weighted_spearman": 0.2458187134502924,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.39822568789410184,
+          "ci95_high": 0.7668657169936096,
+          "perm_p": 0.08945527236381809
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.0591524382900023,
+            "spearman": 0.022634464462062943
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.011431224039592914,
+            "spearman": -0.03968076840442134
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.07713531635252871,
+            "spearman": 0.11529245947850598
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.1785714285714286,
+            "pearson": -0.15544474514211087,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.5448368005496113,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.3688888888888889,
+            "pearson": 0.3600442275222147,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.16783216783216784,
+            "pearson": -0.20974963592744564,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.0709977078780902,
+            "pearson": -0.04344093582797257,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.3946648814672956,
+            "pearson": 0.31644852565622494,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.16766767666785626,
+            "pearson": 0.43530101938393934,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7460988895940301,
+            "pearson": 0.5208045091280255,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5915639647713589,
+            "pearson": 0.771179894183826,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.23854214911071145,
+            "pearson": -0.27827112259352565,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "loo_seq": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.28899713804114135,
+          "weighted_spearman": 0.26274200533466074,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.027058340499375222,
+          "ci95_high": 0.5487394019577384,
+          "perm_p": 0.0034982508745627187
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.30910623975125257,
+          "weighted_spearman": 0.2746000134241801,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.006726644239939956,
+          "ci95_high": 0.6079139156373925,
+          "perm_p": 0.011494252873563218
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.3328669554222742,
+          "weighted_spearman": 0.29344139794041757,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1678321678321678,
+          "weighted_spearman": 0.16783216783216784,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.2458362422101074,
+          "weighted_spearman": 0.23777777777777778,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.4078610167513704,
+          "ci95_high": 0.7476384821574457,
+          "perm_p": 0.095952023988006
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.06980841476448192,
+            "spearman": 0.04894638730330363
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.06073177896654837,
+            "spearman": 0.014948490640203932
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.10615579023639427,
+            "spearman": 0.17477096546863988
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.07142857142857144,
+            "pearson": -0.13611605793405482,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.6078531196399964,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.38598290598290597,
+            "pearson": 0.38833517565194786,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.16783216783216784,
+            "pearson": -0.2370085156225066,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.09743302464120891,
+            "pearson": 0.036086234989784326,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.09107651110783746,
+            "pearson": 0.28123186197436717,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.05988131309566294,
+            "pearson": 0.451454050899392,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7496517414492399,
+            "pearson": 0.5227954243802645,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.563394252163199,
+            "pearson": 0.7642050895313209,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": 0.12232930723626229,
+            "pearson": 0.22805209442438606,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      }
+    },
+    "v2-Meta-3D+PLL+NM: NNLS (Physics + PLL + NM)": {
+      "loto": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.2630495563015864,
+          "weighted_spearman": 0.23096843160138175,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.06442029103098287,
+          "ci95_high": 0.5485081112352208,
+          "perm_p": 0.0069965017491254375
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.2934544431515548,
+          "weighted_spearman": 0.24837288105648256,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.06280095336631449,
+          "ci95_high": 0.5890965820219165,
+          "perm_p": 0.014492753623188406
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.3147384389209597,
+          "weighted_spearman": 0.2625859480960675,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1678321678321678,
+          "weighted_spearman": 0.16783216783216784,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.19736760393418,
+          "weighted_spearman": 0.19432748538011696,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.4481249103548577,
+          "ci95_high": 0.760294508581728,
+          "perm_p": 0.14442778610694654
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.1372461687426674,
+            "spearman": 0.03204408812433998
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.030227260623271926,
+            "spearman": -0.010015488728936634
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.14960773691291063,
+            "spearman": 0.14559548978153627
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.14285714285714288,
+            "pearson": -0.020944638973809847,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.5435031316850716,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.30324786324786324,
+            "pearson": 0.37299560184942704,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.16783216783216784,
+            "pearson": -0.26085688718274724,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.09818831940586945,
+            "pearson": 0.03840011000419141,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.09107651110783746,
+            "pearson": 0.24696343090052378,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.11976262619132588,
+            "pearson": 0.4417028168387293,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7709688525804979,
+            "pearson": 0.5337600094735564,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.6267761055315589,
+            "pearson": 0.7400180434844371,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.23854214911071145,
+            "pearson": -0.329266722648356,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "cluster_disjoint": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.2792239229355679,
+          "weighted_spearman": 0.2509076484366739,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.039999687253269536,
+          "ci95_high": 0.5604663239963429,
+          "perm_p": 0.0034982508745627187
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.2920633750543779,
+          "weighted_spearman": 0.25332489255520513,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.032373002144498356,
+          "ci95_high": 0.6019692603452,
+          "perm_p": 0.01249375312343828
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.3131248810322797,
+          "weighted_spearman": 0.26841184397691764,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1678321678321678,
+          "weighted_spearman": 0.16783216783216784,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.2518693103007264,
+          "weighted_spearman": 0.2458187134502924,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.39822568789410184,
+          "ci95_high": 0.7668657169936096,
+          "perm_p": 0.08945527236381809
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.05576357406300424,
+            "spearman": 0.019900303343321893
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.000533261054923562,
+            "spearman": -0.03926221066649563
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.07713531635252871,
+            "spearman": 0.11529245947850598
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.1785714285714286,
+            "pearson": -0.15544474514211087,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.5448368005496113,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.3688888888888889,
+            "pearson": 0.3600442275222147,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.16783216783216784,
+            "pearson": -0.21339341811908719,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.04380709635031098,
+            "pearson": -0.0550838215783845,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.3946648814672956,
+            "pearson": 0.32148170835475887,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.16766767666785626,
+            "pearson": 0.42552232359337927,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7460988895940301,
+            "pearson": 0.514892035139909,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5915639647713589,
+            "pearson": 0.7643205068531957,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.23854214911071145,
+            "pearson": -0.42330660591311653,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "loo_seq": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.28448821458372214,
+          "weighted_spearman": 0.2582108860888636,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.034947420579866106,
+          "ci95_high": 0.5416557294382861,
+          "perm_p": 0.004997501249375313
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.3025375242070267,
+          "weighted_spearman": 0.26791661253662935,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.02185481093270015,
+          "ci95_high": 0.6000604682352031,
+          "perm_p": 0.013993003498250875
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.3263985486007458,
+          "weighted_spearman": 0.2868126334244179,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1608391608391609,
+          "weighted_spearman": 0.16083916083916086,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.2458362422101074,
+          "weighted_spearman": 0.23777777777777778,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.4078610167513704,
+          "ci95_high": 0.7476384821574457,
+          "perm_p": 0.095952023988006
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.06554275801481375,
+            "spearman": 0.04223823624084161
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.04690928431471611,
+            "spearman": 0.000896909438412236
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.10615579023639427,
+            "spearman": 0.17477096546863988
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.07142857142857144,
+            "pearson": -0.13611605793405482,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.6078531196399964,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.38598290598290597,
+            "pearson": 0.38833517565194786,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.16083916083916086,
+            "pearson": -0.26349624324229615,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.09441184558256677,
+            "pearson": 0.019616614395632767,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.09107651110783746,
+            "pearson": 0.24910266958785648,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.05988131309566294,
+            "pearson": 0.4346892157858852,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7496517414492399,
+            "pearson": 0.5088668666134847,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.556351824011159,
+            "pearson": 0.7501480514608843,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": 0.0917469804271967,
+            "pearson": 0.1810527556630631,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      }
+    },
+    "v2-Full-600M: NNLS(3D+PLL+NM) + 0.2*ESMC600 L2": {
+      "loto": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.276451124021609,
+          "weighted_spearman": 0.24276963044246155,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.04841661237996223,
+          "ci95_high": 0.5486747612385292,
+          "perm_p": 0.004997501249375313
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.3195621655089836,
+          "weighted_spearman": 0.2733768715692975,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.010143152327173043,
+          "ci95_high": 0.6013323707674078,
+          "perm_p": 0.0079960019990005
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.35488361862662465,
+          "weighted_spearman": 0.3031089480412139,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.10489510489510491,
+          "weighted_spearman": 0.10489510489510491,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.18215041050016548,
+          "weighted_spearman": 0.17833333333333332,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.44584871472177334,
+          "ci95_high": 0.7237523649569372,
+          "perm_p": 0.17791104447776113
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.18942587993284343,
+            "spearman": 0.05554246344373357
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.04323607394391894,
+            "spearman": 0.0033260391674453747
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.14142342003252825,
+            "spearman": 0.1271317829457364
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.03571428571428572,
+            "pearson": 0.03537773266980225,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.3937028825944785,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.30871794871794866,
+            "pearson": 0.32550324487590293,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.10489510489510491,
+            "pearson": -0.17271803643960856,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.12915540475695136,
+            "pearson": 0.07658041449228488,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.3946648814672956,
+            "pearson": 0.3542651680058417,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.11976262619132588,
+            "pearson": 0.450913859809707,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7709688525804979,
+            "pearson": 0.5313242500194806,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.6479033899876788,
+            "pearson": 0.729822659772938,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.23242568374889835,
+            "pearson": -0.3235168843650746,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "cluster_disjoint": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.265967751452249,
+          "weighted_spearman": 0.24213086908062337,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.06727258459076707,
+          "ci95_high": 0.5654269183978374,
+          "perm_p": 0.005997001499250375
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.2751794290668546,
+          "weighted_spearman": 0.24211525411614168,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.06361280939700577,
+          "ci95_high": 0.5998420093376463,
+          "perm_p": 0.017491254372813594
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.29812522774422595,
+          "weighted_spearman": 0.26016027427896554,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.13986013986013993,
+          "weighted_spearman": 0.1398601398601399,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.2464168854176532,
+          "weighted_spearman": 0.24216374269005847,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.4038195811478098,
+          "ci95_high": 0.7872109540923852,
+          "perm_p": 0.095952023988006
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.0893988368341505,
+            "spearman": 0.04087699291699359
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.012588351152324734,
+            "spearman": -0.024739752009537506
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.07376323391978254,
+            "spearman": 0.11966173361522198
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.28571428571428575,
+            "pearson": -0.030161926684387143,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.3821879285128428,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.3347008547008547,
+            "pearson": 0.3010620415320754,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.1398601398601399,
+            "pearson": -0.1566893889625015,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.0619341707021638,
+            "pearson": 0.0023304672444369456,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.3946648814672956,
+            "pearson": 0.33330302811556145,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.17964393928698885,
+            "pearson": 0.4382944139819305,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7070175191867238,
+            "pearson": 0.5133154132963411,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5915639647713589,
+            "pearson": 0.7440646958016254,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.2935903373670295,
+            "pearson": -0.3870743108375785,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "loo_seq": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.3306603768424501,
+          "weighted_spearman": 0.31464802248826684,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": 0.024167449433793058,
+          "ci95_high": 0.590448907669366,
+          "perm_p": 0.0009995002498750624
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.3356115427898328,
+          "weighted_spearman": 0.31868916650352697,
+          "precision_at_20": 0.1875,
+          "ci95_low": 0.043179475291510776,
+          "ci95_high": 0.618042567374534,
+          "perm_p": 0.004997501249375313
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.3710781171690209,
+          "weighted_spearman": 0.353949410201599,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1188811188811189,
+          "weighted_spearman": 0.1188811188811189,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.3201774054068576,
+          "weighted_spearman": 0.306140350877193,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.32243648869473557,
+          "ci95_high": 0.7988079389046095,
+          "perm_p": 0.04597701149425287
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.12807150023569572,
+            "spearman": 0.10984976785090524
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.06877269889785494,
+            "spearman": 0.04572743286838382
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.12653580405185147,
+            "spearman": 0.22071881606765326
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.14285714285714288,
+            "pearson": -0.02273937018193438,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.47231067386887887,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.4666666666666667,
+            "pearson": 0.4117686877465719,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.1188811188811189,
+            "pearson": -0.253148591623465,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.22507783986883922,
+            "pearson": 0.19478874949575134,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.3946648814672956,
+            "pearson": 0.34367507161005073,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.11976262619132588,
+            "pearson": 0.42390434818526346,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.6288547783721111,
+            "pearson": 0.48874464160131026,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.556351824011159,
+            "pearson": 0.7265183714377831,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": 0.20184335693983277,
+            "pearson": 0.2537045439873897,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      }
+    },
+    "v2-Full-300M: NNLS(3D+PLL+NM) + 0.2*ESMC300 L2": {
+      "loto": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.2498406081530705,
+          "weighted_spearman": 0.21103997569094732,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.08806645435638501,
+          "ci95_high": 0.5112281802037466,
+          "perm_p": 0.009495252373813094
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.29848126857288915,
+          "weighted_spearman": 0.2441450752552584,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.05862536660367367,
+          "ci95_high": 0.5832770098674197,
+          "perm_p": 0.011494252873563218
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.3351126913443206,
+          "weighted_spearman": 0.27365483966681975,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.07692307692307691,
+          "weighted_spearman": 0.07692307692307693,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.1434904930138768,
+          "weighted_spearman": 0.14134502923976608,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.5404000320656666,
+          "ci95_high": 0.68958997338038,
+          "perm_p": 0.24187906046976512
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.1414737882246264,
+            "spearman": 0.03665070610965097
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.022101281466543818,
+            "spearman": -0.031481168994258193
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.18151660259276817,
+            "spearman": 0.13150105708245244
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.0,
+            "pearson": 0.034794091418194555,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.31442999629481455,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.26427350427350427,
+            "pearson": 0.3589744017859814,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.07692307692307693,
+            "pearson": -0.21545735992389808,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.09139066652392464,
+            "pearson": 0.06039688332221723,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.3946648814672956,
+            "pearson": 0.31287889568701605,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.05988131309566294,
+            "pearson": 0.4670218742753226,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7709688525804979,
+            "pearson": 0.5260405351647529,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.7112852433560387,
+            "pearson": 0.7638204866090713,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.38533731779422625,
+            "pearson": -0.5732914065341033,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "cluster_disjoint": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.2656561619920212,
+          "weighted_spearman": 0.24046060459091487,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": -0.07086477611457241,
+          "ci95_high": 0.5448367158116362,
+          "perm_p": 0.0069965017491254375
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.25929523707419716,
+          "weighted_spearman": 0.2265960584382662,
+          "precision_at_20": 0.1875,
+          "ci95_low": -0.06753981605089411,
+          "ci95_high": 0.5766177447366988,
+          "perm_p": 0.021989005497251374
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.28199501327664594,
+          "weighted_spearman": 0.24437051712605568,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1258741258741259,
+          "weighted_spearman": 0.1258741258741259,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.27897169417206036,
+          "weighted_spearman": 0.26964912280701747,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.48149959277217697,
+          "ci95_high": 0.7751099285037487,
+          "perm_p": 0.06696651674162919
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.07194833201001653,
+            "spearman": 0.04639901772128273
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": -0.0013931976233599948,
+            "spearman": -0.041272782657603056
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.12328202752601565,
+            "spearman": 0.17392529950669483
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.14285714285714288,
+            "pearson": -0.03541482085799634,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.2459995876511956,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.4133333333333333,
+            "pearson": 0.3642244096125111,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.1258741258741259,
+            "pearson": -0.18985302884305572,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.058912991643521664,
+            "pearson": -0.02671042600639316,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.3946648814672956,
+            "pearson": 0.35382612734991686,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.16766767666785626,
+            "pearson": 0.44272988602879626,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.7070175191867238,
+            "pearson": 0.5075441887270081,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.5915639647713589,
+            "pearson": 0.7710720486680058,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.38533731779422625,
+            "pearson": -0.5953161191242677,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      },
+      "loo_seq": {
+        "overall": {
+          "n_groups": 10,
+          "n_samples": 118,
+          "fisher_z_spearman": 0.31919390362153577,
+          "weighted_spearman": 0.2960256194084143,
+          "precision_at_20": 0.21525423728813559,
+          "ci95_low": 0.002631453649169899,
+          "ci95_high": 0.5698475589795466,
+          "perm_p": 0.0024987506246876563
+        },
+        "nanobody": {
+          "n_groups": 7,
+          "n_samples": 80,
+          "fisher_z_spearman": 0.3238376366360583,
+          "weighted_spearman": 0.2983877886274111,
+          "precision_at_20": 0.1875,
+          "ci95_low": 0.008482906997915563,
+          "ci95_high": 0.61884746107613,
+          "perm_p": 0.005997001499250375
+        },
+        "nanobody_lab": {
+          "n_groups": 6,
+          "n_samples": 68,
+          "fisher_z_spearman": 0.35650684711397645,
+          "weighted_spearman": 0.3288313761721085,
+          "precision_at_20": 0.22058823529411764
+        },
+        "nanobody_genscript_cda2d": {
+          "n_groups": 1,
+          "n_samples": 12,
+          "fisher_z_spearman": 0.1258741258741259,
+          "weighted_spearman": 0.1258741258741259,
+          "precision_at_20": 0.0
+        },
+        "miniprotein": {
+          "n_groups": 3,
+          "n_samples": 38,
+          "fisher_z_spearman": 0.30936756530648385,
+          "weighted_spearman": 0.29105263157894734,
+          "precision_at_20": 0.2736842105263158,
+          "ci95_low": -0.4111748785958702,
+          "ci95_high": 0.7704848781613046,
+          "perm_p": 0.05697151424287856
+        },
+        "global": {
+          "all": {
+            "n": 137,
+            "pearson": 0.0902948530025077,
+            "spearman": 0.09105853925685915
+          },
+          "Nanobody": {
+            "n": 93,
+            "pearson": 0.0690728805084696,
+            "spearman": 0.038724065003448285
+          },
+          "Miniprotein": {
+            "n": 44,
+            "pearson": 0.1915911471611085,
+            "spearman": 0.23847780126849893
+          }
+        },
+        "per_group": {
+          "Miniprotein__technion_nanodsf__HSP-BT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-BT",
+            "n": 7,
+            "spearman": 0.0,
+            "pearson": -0.024238460133658813,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__HSP-SF": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "HSP-SF",
+            "n": 5,
+            "spearman": -0.3,
+            "pearson": -0.3986654147867264,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Miniprotein__technion_nanodsf__NAT": {
+            "modality": "Miniprotein",
+            "assay": "technion_nanodsf",
+            "target_code": "NAT",
+            "n": 26,
+            "spearman": 0.483076923076923,
+            "pearson": 0.4572538171740811,
+            "precision_at_20": 0.4,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__genscript_dsf__CDA": {
+            "modality": "Nanobody",
+            "assay": "genscript_dsf",
+            "target_code": "CDA",
+            "n": 12,
+            "spearman": 0.1258741258741259,
+            "pearson": -0.2706104012256817,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA",
+            "n": 20,
+            "spearman": 0.25680021998458163,
+            "pearson": 0.2306155596642408,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CDA-SF": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CDA-SF",
+            "n": 6,
+            "spearman": 0.3946648814672956,
+            "pearson": 0.31743748466212435,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__CHS": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "CHS",
+            "n": 8,
+            "spearman": 0.05988131309566294,
+            "pearson": 0.4409183693492098,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__HSP-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "HSP-BT",
+            "n": 12,
+            "spearman": 0.6857004080554658,
+            "pearson": 0.4881234704771406,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH",
+            "n": 12,
+            "spearman": 0.563394252163199,
+            "pearson": 0.7679338062609945,
+            "precision_at_20": 0.0,
+            "rmse": null,
+            "mae": null
+          },
+          "Nanobody__lab_tm_workbook__TRH-BT": {
+            "modality": "Nanobody",
+            "assay": "lab_tm_workbook",
+            "target_code": "TRH-BT",
+            "n": 10,
+            "spearman": -0.06116465361813114,
+            "pearson": 0.07238765756249625,
+            "precision_at_20": 0.5,
+            "rmse": null,
+            "mae": null
+          }
+        }
+      }
+    }
+  },
+  "learned_weights_loto": {
+    "v2_meta_phys_nm": {
+      "Nanobody": {
+        "esmc600m_pll_fr_mean": 0.0288,
+        "esmc600m_pll_p10": 0.2698,
+        "esmc600m_wt_top3_frac": 0.1952,
+        "tmpnn_site_best_p10": 0.1299,
+        "rosetta_hbond_per_res": 0.2446,
+        "megascale_dg_esmc_300m": 0.0899,
+        "nanomelt_tm": 0.0417
+      },
+      "Miniprotein": {
+        "esmc600m_wt_top1_frac": 0.124,
+        "esmc600m_margin_mean": 0.0943,
+        "esmc600m_pll_p10": 0.2985,
+        "ef2_plddt_mean": 0.1598,
+        "rosetta_reu_per_res": 0.0415,
+        "rosetta_rama_prepro_per_res": 0.2141,
+        "tmpnn_site_best_p10": 0.0678
+      }
+    }
+  },
+  "all_150_loto": {
+    "v2-ZS-SeqOnly (0 params, All-150)": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 131,
+        "fisher_z_spearman": 0.4181891280367812,
+        "weighted_spearman": 0.3926044560652348,
+        "precision_at_20": 0.38295165394402036,
+        "ci95_low": 0.19456992279544746,
+        "ci95_high": 0.6311308020157619,
+        "perm_p": 0.0004997501249375312
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 85,
+        "fisher_z_spearman": 0.4368014629742885,
+        "weighted_spearman": 0.4011511813083815,
+        "precision_at_20": 0.30980392156862746,
+        "ci95_low": 0.13881377284178287,
+        "ci95_high": 0.6957068740028174,
+        "perm_p": 0.0004997501249375312
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 73,
+        "fisher_z_spearman": 0.4575760201139115,
+        "weighted_spearman": 0.4176638192167236,
+        "precision_at_20": 0.3607305936073059
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.30069930069930073,
+        "weighted_spearman": 0.30069930069930073,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 46,
+        "fisher_z_spearman": 0.3828623555849437,
+        "weighted_spearman": 0.37681159420289845,
+        "precision_at_20": 0.5181159420289855,
+        "ci95_low": -0.008475957411736287,
+        "ci95_high": 0.6795742874122784,
+        "perm_p": 0.010994502748625687
+      },
+      "global": {
+        "all": {
+          "n": 150,
+          "pearson": 0.13347323299524239,
+          "spearman": 0.09614014255267078
+        },
+        "Nanobody": {
+          "n": 98,
+          "pearson": 0.11849963436656713,
+          "spearman": 0.15448180373189419
+        },
+        "Miniprotein": {
+          "n": 52,
+          "pearson": 0.21607080141736748,
+          "spearman": 0.21574319132587721
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 8,
+          "spearman": 0.2380952380952381,
+          "pearson": -0.1788761798057953,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 9,
+          "spearman": 0.19999999999999998,
+          "pearson": 0.09071901230487284,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 29,
+          "spearman": 0.469950738916256,
+          "pearson": 0.46364750424792794,
+          "precision_at_20": 0.6666666666666666,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.30069930069930073,
+          "pearson": -0.14265423193151322,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": 0.30513908492285585,
+          "pearson": 0.26674973928982065,
+          "precision_at_20": 0.25,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": -0.21251185925162072,
+          "pearson": 0.012594538548116607,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.05988131309566294,
+          "pearson": 0.4650108645908252,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 13,
+          "spearman": 0.7660910188636757,
+          "pearson": 0.6528833251252335,
+          "precision_at_20": 0.3333333333333333,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 13,
+          "spearman": 0.5690694587131248,
+          "pearson": 0.5985784700869583,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 13,
+          "spearman": 0.6019701189699784,
+          "pearson": 0.3905407340361904,
+          "precision_at_20": 1.0,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    },
+    "v2-ZS-3D+PLL+NM (0 params, All-150)": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 131,
+        "fisher_z_spearman": 0.37884048289015326,
+        "weighted_spearman": 0.3479968057934126,
+        "precision_at_20": 0.3040712468193384,
+        "ci95_low": 0.1087173683238035,
+        "ci95_high": 0.6039573111510556,
+        "perm_p": 0.0004997501249375312
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 85,
+        "fisher_z_spearman": 0.42016831676780103,
+        "weighted_spearman": 0.3851200071359542,
+        "precision_at_20": 0.25098039215686274,
+        "ci95_low": 0.06934327257057012,
+        "ci95_high": 0.6770186567452079,
+        "perm_p": 0.0014992503748125937
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 73,
+        "fisher_z_spearman": 0.4524034111398528,
+        "weighted_spearman": 0.4150908790820502,
+        "precision_at_20": 0.2922374429223744
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.20279720279720284,
+        "weighted_spearman": 0.2027972027972028,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 46,
+        "fisher_z_spearman": 0.2984418456128569,
+        "weighted_spearman": 0.27939958592132497,
+        "precision_at_20": 0.40217391304347827,
+        "ci95_low": -0.12719083004370713,
+        "ci95_high": 0.6274124146457044,
+        "perm_p": 0.031984007996002
+      },
+      "global": {
+        "all": {
+          "n": 150,
+          "pearson": 0.06304056830476898,
+          "spearman": 0.08844138893141595
+        },
+        "Nanobody": {
+          "n": 98,
+          "pearson": 0.09285759724008193,
+          "spearman": 0.1091267689348695
+        },
+        "Miniprotein": {
+          "n": 52,
+          "pearson": 0.09143053212513567,
+          "spearman": 0.1576880389311022
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 8,
+          "spearman": 0.261904761904762,
+          "pearson": -0.01734949733076481,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 9,
+          "spearman": -0.5,
+          "pearson": -0.5783813055019977,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 29,
+          "spearman": 0.5261083743842363,
+          "pearson": 0.5238204607354745,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.2027972027972028,
+          "pearson": -0.21466131572933747,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": 0.3950191619174594,
+          "pearson": 0.2947565273358906,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": -0.09107651110783746,
+          "pearson": 0.09926444187961912,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.03592878785739777,
+          "pearson": 0.43552345901848627,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 13,
+          "spearman": 0.7883773030488009,
+          "pearson": 0.6611856527937107,
+          "precision_at_20": 0.3333333333333333,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 13,
+          "spearman": 0.555257093210379,
+          "pearson": 0.6412575323393982,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 13,
+          "spearman": 0.39946404208146036,
+          "pearson": 0.35327936464060566,
+          "precision_at_20": 1.0,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    },
+    "v2-Meta-3D+PLL+NM (LOTO, All-150)": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 131,
+        "fisher_z_spearman": 0.312398927581505,
+        "weighted_spearman": 0.28575797169959705,
+        "precision_at_20": 0.34096692111959287,
+        "ci95_low": 0.04140145361759867,
+        "ci95_high": 0.5543136474990915,
+        "perm_p": 0.0009995002498750624
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 85,
+        "fisher_z_spearman": 0.376076484279372,
+        "weighted_spearman": 0.34029141744851066,
+        "precision_at_20": 0.25098039215686274,
+        "ci95_low": 0.025831124911156144,
+        "ci95_high": 0.6388086285273247,
+        "perm_p": 0.001999000499750125
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 73,
+        "fisher_z_spearman": 0.4075254612390189,
+        "weighted_spearman": 0.36864088313886834,
+        "precision_at_20": 0.2922374429223744
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.1678321678321678,
+        "weighted_spearman": 0.16783216783216784,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 46,
+        "fisher_z_spearman": 0.18739896389546234,
+        "weighted_spearman": 0.18498964803312629,
+        "precision_at_20": 0.5072463768115941,
+        "ci95_low": -0.2378146042952306,
+        "ci95_high": 0.6486887644439067,
+        "perm_p": 0.13043478260869565
+      },
+      "global": {
+        "all": {
+          "n": 150,
+          "pearson": 0.13705585314324983,
+          "spearman": 0.07061578587259099
+        },
+        "Nanobody": {
+          "n": 98,
+          "pearson": 0.07249444727977523,
+          "spearman": 0.06719571986336662
+        },
+        "Miniprotein": {
+          "n": 52,
+          "pearson": 0.12047695629389459,
+          "spearman": 0.10962178775719285
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 8,
+          "spearman": 0.261904761904762,
+          "pearson": -0.09122735357254043,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 9,
+          "spearman": -0.4666666666666666,
+          "pearson": -0.5530358828605969,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 29,
+          "spearman": 0.3660098522167487,
+          "pearson": 0.401263400110319,
+          "precision_at_20": 0.6666666666666666,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.16783216783216784,
+          "pearson": -0.22297907416523804,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": 0.2031742916936837,
+          "pearson": 0.10282055893545555,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": 0.09107651110783746,
+          "pearson": 0.23356317531161624,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.03592878785739777,
+          "pearson": 0.45341090208523444,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 13,
+          "spearman": 0.7883773030488009,
+          "pearson": 0.6434147097767847,
+          "precision_at_20": 0.3333333333333333,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 13,
+          "spearman": 0.5138199967021417,
+          "pearson": 0.6078867681918101,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 13,
+          "spearman": 0.3911418745380966,
+          "pearson": 0.3183659400678266,
+          "precision_at_20": 1.0,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    },
+    "v2-Full-600M: NNLS + 0.2*ESMC600 L2 (LOTO, All-150)": {
+      "overall": {
+        "n_groups": 10,
+        "n_samples": 131,
+        "fisher_z_spearman": 0.3236976352699557,
+        "weighted_spearman": 0.29509611764825167,
+        "precision_at_20": 0.34096692111959287,
+        "ci95_low": 0.07248378940082463,
+        "ci95_high": 0.5363767557069721,
+        "perm_p": 0.0014992503748125937
+      },
+      "nanobody": {
+        "n_groups": 7,
+        "n_samples": 85,
+        "fisher_z_spearman": 0.41139911361628245,
+        "weighted_spearman": 0.37585961885173136,
+        "precision_at_20": 0.25098039215686274,
+        "ci95_low": 0.12407469873604797,
+        "ci95_high": 0.6535647696909055,
+        "perm_p": 0.0014992503748125937
+      },
+      "nanobody_lab": {
+        "n_groups": 6,
+        "n_samples": 73,
+        "fisher_z_spearman": 0.4510644352798232,
+        "weighted_spearman": 0.4146540537544587,
+        "precision_at_20": 0.2922374429223744
+      },
+      "nanobody_genscript_cda2d": {
+        "n_groups": 1,
+        "n_samples": 12,
+        "fisher_z_spearman": 0.13986013986013993,
+        "weighted_spearman": 0.1398601398601399,
+        "precision_at_20": 0.0
+      },
+      "miniprotein": {
+        "n_groups": 3,
+        "n_samples": 46,
+        "fisher_z_spearman": 0.14710168143724506,
+        "weighted_spearman": 0.14585921325051754,
+        "precision_at_20": 0.5072463768115941,
+        "ci95_low": -0.2879155360837564,
+        "ci95_high": 0.4745032656292894,
+        "perm_p": 0.191904047976012
+      },
+      "global": {
+        "all": {
+          "n": 150,
+          "pearson": 0.20920513543171707,
+          "spearman": 0.12816076730687778
+        },
+        "Nanobody": {
+          "n": 98,
+          "pearson": 0.08929560649959706,
+          "spearman": 0.08802070767157796
+        },
+        "Miniprotein": {
+          "n": 52,
+          "pearson": 0.1047962910846081,
+          "spearman": 0.08332621873132416
+        }
+      },
+      "per_group": {
+        "Miniprotein__technion_nanodsf__HSP-BT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-BT",
+          "n": 8,
+          "spearman": 0.04761904761904763,
+          "pearson": -0.08760036211891377,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__HSP-SF": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "HSP-SF",
+          "n": 9,
+          "spearman": -0.5,
+          "pearson": -0.5069757457195496,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Miniprotein__technion_nanodsf__NAT": {
+          "modality": "Miniprotein",
+          "assay": "technion_nanodsf",
+          "target_code": "NAT",
+          "n": 29,
+          "spearman": 0.37339901477832504,
+          "pearson": 0.3733044267942916,
+          "precision_at_20": 0.6666666666666666,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__genscript_dsf__CDA": {
+          "modality": "Nanobody",
+          "assay": "genscript_dsf",
+          "target_code": "CDA",
+          "n": 12,
+          "spearman": 0.1398601398601399,
+          "pearson": -0.1586309651666185,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA",
+          "n": 20,
+          "spearman": 0.20392958645834422,
+          "pearson": 0.16879727631894015,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CDA-SF": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CDA-SF",
+          "n": 6,
+          "spearman": 0.3946648814672956,
+          "pearson": 0.34507041103365926,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__CHS": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "CHS",
+          "n": 8,
+          "spearman": 0.05988131309566294,
+          "pearson": 0.4564384170144921,
+          "precision_at_20": 0.5,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__HSP-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "HSP-BT",
+          "n": 13,
+          "spearman": 0.7855915175256603,
+          "pearson": 0.6430264974377525,
+          "precision_at_20": 0.3333333333333333,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH",
+          "n": 13,
+          "spearman": 0.5773568780147722,
+          "pearson": 0.5876675826691325,
+          "precision_at_20": 0.0,
+          "rmse": null,
+          "mae": null
+        },
+        "Nanobody__lab_tm_workbook__TRH-BT": {
+          "modality": "Nanobody",
+          "assay": "lab_tm_workbook",
+          "target_code": "TRH-BT",
+          "n": 13,
+          "spearman": 0.4327527122549154,
+          "pearson": 0.34453194123366115,
+          "precision_at_20": 1.0,
+          "rmse": null,
+          "mae": null
+        }
+      }
+    }
+  }
+}

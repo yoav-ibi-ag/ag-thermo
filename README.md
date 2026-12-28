@@ -1,104 +1,78 @@
 # ag-thermo
 
-Nanobody thermostability (Tm) prediction and ranking for in-house binder design.
+Thermostability (\(T_m\)) ranking and analysis for **both Nanobodies (VHHs) and De Novo Miniproteins** in IBI-Ag binder design.
 
-The practical deliverable is a **pure-sequence stability ranker** (ESM-C 600M +
-pairwise learning-to-rank) that scores candidate VHH *within a known target* to
-prioritize them before synthesis. This repo also holds the full comparison of
-predictors, a Phase-0 power analysis, and the structure-feature experiments.
+> **Current Production Deliverable (`v2`, Dec 2026):** `scripts/score_tm_v2.py` — a **0-parameter modality-aware physics + `ESM-C 600M` masked-marginal PLL ranker** validated across **150 experimental measurements (146 unique sequences)** spanning Nanobodies (3 assays) and De Novo Miniproteins (Technion nanoDSF).  
+> **Operational scope:** Use as an **in-campaign triage / negative-selection ranker**, **not** an absolute-°C predictor.
 
-## TL;DR findings
+---
 
-- **Zero-shot off-the-shelf predictors ceiling out at within-target Spearman ~0.21**
-  (NanoMelt ≈ ESM-C). PPTStab is unusable (predicts a flat ~50 °C for all VHH).
-- **Naively fine-tuning / regressing absolute Tm on the 77 labels makes ranking
-  *worse*** (overfitting on a narrow 46–68 °C range, 6–19 binders/target).
-- **Switching the objective to within-target ranking + using ESM-C embeddings
-  roughly doubles ranking to ρ≈0.46** (LOO, n-weighted over 73 binders) — about
-  halfway to the noise/range ceiling (~0.94) — and turns every target positive,
-  including the three that were negative zero-shot. No new data required.
-- Power analysis: the bottleneck is **model/representation + label count, not Tm
-  range**. ~30 binders/target over 4–6 targets (one assay, error ≤1.5 °C) is the
-  target for a reliable target-specific model.
-- **Structure energetics (Rosetta FastRelax + ThermoMPNN site-saturation ddG) do
-  not improve the ranker.** On their own they beat NanoMelt (ρ=0.24 vs 0.13), but
-  added to ESM-C they change nothing within-target (0.438 → 0.444) and they
-  *halve* transfer to an unseen target (LOTO 0.446 → 0.238). Production model
-  stays **ESM-C 600M only**.
-- Robustness: ρ=0.438 with bootstrap 95% CI [0.18, 0.63], permutation null mean
-  −0.06 (p95 = 0.19), **p = 0.003**. Real signal, wide error bars — exactly the
-  precision the power analysis predicted for n=77.
+## v2 Production Scorer (Recommended)
 
-See `data/tm_predictor/report.md`, `.../rank_bakeoff/README.md`,
-`.../rank_bakeoff/robustness_metrics.json`, and `.../power/README.md` for the
-full write-ups and figures.
+Two zero-fitting modes calibrated against the clean-exact `n = 137` in-house benchmark (`data/tm_predictor/v2/tm_v2_reference_bundle.joblib`):
 
-## Design levers
-
-Univariate within-target Spearman against Tm (robust to the collinearity that
-makes the multivariate coefficients unstable):
-
-| feature | ρ | direction |
-| --- | --- | --- |
-| `SAP_B_sap_score` | −0.29 | lower surface aggregation propensity → more stable |
-| `sheet_aliphatic` | −0.27 | lower aliphatic index → more stable |
-| `sap_pos_sum` | −0.25 | lower positive-SAP surface → more stable |
-| `rosetta_reu_per_res` | −0.24 | more negative relaxed energy/residue → more stable |
-| `tmpnn_ddg_max` | +0.18 | (weak) |
-
-So even though the energetic features do not help the ranker, Rosetta energy per
-residue and SAP are the most actionable single knobs for designing toward
-stability.
-
-## The scorer
+* **`--mode seq` (~0.5s/seq on GPU):** `ESM-C 600M` exact masked-marginal PLL (with VHH IMGT `FR1–4` vs. `CDR1–3` split) + `ESM-C 300M` `MegaScale ΔG` Ridge prior (+ `NanoMelt` for VHHs). Best for **Nanobodies** and large initial libraries.
+* **`--mode full` (~2.1s/seq with `--pdb-dir`):** Adds uniform monomer 3D physics (`pLDDT` from CA B-factor + `ThermoMPNN` SSM stabilization headroom + 12-core `Rosetta FastRelax` `ref2015`). Best for **De Novo Miniprotein** pre-synthesis finalist triage.
 
 ```bash
-# train the artifact from the 77 in-house labels (sklearn only)
-python scripts/tm_rank_score.py train
+# Fast sequence-only screening (VHHs or 1,000+ initial candidates)
+python scripts/score_tm_v2.py -i candidates.fasta -o scored_seq.csv --mode seq --device cuda:0
 
-# score candidate VHH (FASTA or one-seq-per-line); embeds with ESM-C 600M
-python scripts/tm_rank_score.py score -i candidates.fasta -o scored.csv \
-    --target Helicoverpa_armigera__Chitin_deacetylases
+# Full 3D + PLL scoring (De Novo Miniprotein finalists with monomer PDBs)
+python scripts/score_tm_v2.py -i candidates.csv -o scored_full.csv --mode full \
+  --pdb-dir /path/to/monomer_pdbs --device cuda:0 --rosetta-workers 12
 ```
 
-Output: `stability_score`, `percentile_global`, and (if `--target` is a known
-target) `percentile_in_target`. Expected within-target ranking quality ~0.44.
-Model artifact: `data/tm_predictor/rank_model/`.
+Accepts FASTA or CSV (`name`, `sequence`, optional `modality`), auto-strips standard N/C-terminal His/HA/Myc purification tags (`--keep-tags` to disable), auto-detects modality (`--modality` to override), and outputs ranked `tm_v2_score`, `percentile_in_modality`, `stability_tier` (`High`/`Medium`/`Low`), and every physical subscore.
+
+### v2 End-to-End CLI Performance (Directly on Patched `ibi_poc.db`, `n = 150` / `137` Clean-Exact)
+
+| Model / Mode | Clean-Exact (`n=137`) FZ \(\rho\) [95% CI] | \(p_{\text{perm}}\) | Nanobody (`Lab77` / `CDA2D`) | Miniprotein (`NAT`) | All-150 FZ \(\rho\) | Practical Top-50% vs. Bottom-50% \(\Delta T_m\) |
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
+| `TmProt` (`esm2_lora`, external ZS) | `-0.091` `[-0.45, +0.21]` | `0.799` | `-0.038` (`-0.086` / `+0.235`) | `-0.200` (`+0.109`) | `+0.044` | — |
+| `NanoMelt` (VHH-only, external ZS) | `+0.225` `[-0.20, +0.50]` | `0.041` | `+0.225` (`+0.251` / `+0.077`) | *N/A* | `+0.286` | — |
+| `v1` `esmc_600m` Direct L2 (mean-pool, LOTO) | `+0.214` `[-0.08, +0.51]` | `0.023` | `+0.249` (`+0.217` / `+0.420`) | `+0.136` (`+0.095`) | `+0.313` | — |
+| **`v2` CLI `--mode seq`** (76s / 146 seq) | **`+0.310`** `[+0.01, +0.62]` | **`0.0020`** | **`+0.318`** (`+0.331` / **`+0.245`**) | `+0.294` (`+0.329`) | **`+0.406`** (`P@20=0.41`) | MP: `+8.42 °C` / Lab VHH: `+0.76 °C` |
+| **`v2` CLI `--mode full`** (303s / 146 seq) | **`+0.341`** `[+0.05, +0.63]` | **`0.0020`** | `+0.312` (`+0.340` / `+0.147`) | **`+0.398`** (**`+0.502`**) | **`+0.373`** (`NAT +0.535`) | **MP: `+12.95 °C`** (`p=0.032`) / Lab VHH: `+1.12 °C` |
+
+### Key v2 Findings (see `data/tm_predictor/v2/report_v2.md` for full write-up & plots)
+
+1. **Exact masked-marginal PLL crushes mean-pooling:** Mean-pooled embeddings average away single destabilizing residues and 1–5 point mutations. Exact `ESM-C 600M` masked-marginal PLL (`wt_top1_frac`, `wt_top3_frac`, `pll_p10`) reaches **`+0.511`** zero-shot on `NAT` miniproteins and **`+0.477`** on Lab VHHs.
+2. **VHH Framework vs. CDR split is critical:** On VHHs, `FR1–4` PLL hits **`+0.351`** (\(p=0.003\)), whereas `CDR1–3` PLL is pure noise (`+0.032`) and `CDR3` PLL is anti-correlated (`-0.134`, `-0.783` on `CDA2D-D*`).
+3. **Uniform 3D folding unlocks Rosetta + ESMFold + ThermoMPNN:** Refolding all 146 monomers under one uniform protocol eliminated cross-source structure confounders, yielding strong miniprotein signals (`ESMFold pLDDT +0.433`, `Rosetta rama_prepro +0.414`, `REU/res +0.393` on `NAT`) and cross-modality headroom (`ThermoMPNN site_best_p10 +0.199`, \(p=0.029\)), while `SaProtΔG` was near-zero (`+0.017`).
+4. **Why `v1` `PCA(16)` was superseded:** When updated Lab workbook measurements (35/67 shifted VHHs, `TRH` old-vs-new \(\rho = 0.635\)) and de novo miniproteins were combined, unsupervised `PCA(16)` collapsed to `LOTO = -0.008`, and fitting even 7 NNLS weights on in-house data underperformed the 0-parameter equal-weight physics composites (`+0.270` vs. `+0.359`).
+5. **Absolute-\(T_m\) regression still fails:** Every assay-calibrated regressor got `RMSE = 12.4–13.5 °C` vs. dummy per-(modality, assay) mean `12.06 °C`, and 3 identical bridge VHHs showed `+4` to `+30 °C` offsets across Lab / Technion / GenScript assays.
+
+---
+
+## Legacy v1 Work (Oct 2026 — 77 Lab VHHs Only)
+
+The original v1 artifacts (`scripts/tm_rank_score.py`, `data/tm_predictor/rank_model/ranker.joblib`, `data/tm_predictor/report.md`, `data/tm_predictor/power/README.md`, and `data/tm_predictor/rank_bakeoff/`) are preserved for reproducibility of the initial 77-VHH study (Oct 2026 workbook snapshot: LOO \(\rho = 0.438\), 95% CI `[0.18, 0.63]`, LOTO \(\rho = 0.446\), power analysis target of ~30 binders/target across 4–6 targets on a single assay).
 
 ## Layout
 
-```
+```text
 scripts/
-  tm_rank_score.py       # the deliverable: train/score CLI (ESM-C 600M ranker)
-  tm_rank_bakeoff.py     # within-target learning-to-rank representation bake-off
-  tm_predict_compare.py  # full predictor comparison (baselines/recal/ESM-C/stack/PPTStab)
+  score_tm_v2.py         # CURRENT production CLI scorer (v2, VHH + Miniprotein, --mode seq / full)
+  tm_rank_score.py       # legacy v1 train/score CLI (77 Lab VHHs, PCA(16))
+  tm_rank_bakeoff.py     # legacy v1 representation bake-off
+  tm_predict_compare.py  # legacy v1 absolute-Tm predictor comparison
   tm_power_analysis.py   # Phase-0 ceiling / power / learning-curve analysis
-  tm_rank_robustness.py  # bootstrap CI + permutation null + leave-one-target-out
-  tm_rosetta_features.py / relax_score_monomer.xml  # FastRelax monomer energy
-  tm_thermompnn_features.py  # ThermoMPNN site-saturation ddG -> per-VHH summaries
-  tm_embed_inhouse_esmc.py / tm_embed_nanobert.py  # embedding helpers
-  02_embed_esmc.py       # ESM-C loader (local weights) reused for embedding
+  tm_rank_robustness.py  # legacy v1 bootstrap CI + permutation null + LOTO
+  tm_rosetta_features.py / relax_score_monomer.xml  # FastRelax monomer energy (reused by v2)
+  tm_thermompnn_features.py  # ThermoMPNN site-saturation ddG
+  tm_embed_inhouse_esmc.py / tm_embed_nanobert.py / 02_embed_esmc.py
 data/
-  pep_patch/   tm_joined.csv (labels+features), features.csv, pdb/ (monomer structures)
-  nanomelt_eval/  predictions.csv (NanoMelt zero-shot), metrics.json
-  public_tm/   public experimental Tm (764) + NanoMelt datasets
-  tm_predictor/  all derived outputs: metrics, reports, figures, model artifact
-embeddings_esmc_600m/public_tm/  ESM-C 600M embeddings of the public 764
-embeddings_esmc_6b/              ESM-C 6B embeddings of the in-house 77
+  tm_predictor/v2/       # v2 report, reference bundle, CLI eval metrics/CSVs, plots
+  tm_predictor/          # legacy v1 metrics, reports, figures, rank_model/
+  pep_patch/             # legacy v1 77-VHH labels, features, Boltz PDBs
+  nanomelt_eval/         # NanoMelt zero-shot predictions on legacy 77
+  public_tm/             # public experimental Tm (764 VHHs)
+embeddings_esmc_600m/public_tm/  # ESM-C 600M embeddings of the public 764
+embeddings_esmc_6b/              # ESM-C 6B embeddings of the legacy 77
 ```
 
 ## Environments
 
-- Modeling (sklearn/scipy/pandas/matplotlib/joblib): any env, e.g. conda `esmfold2`.
-- ESM-C embedding (`esm` + `accelerate` + `torch`): conda `esmfold2`; ESM-C weights
-  loaded from local HF cache. GPU is much faster — run outside restrictive sandboxes.
-- PPTStab comparison uses its own pinned env (`pptstab`); see its upstream repo.
-- Rosetta features need `rosetta_scripts` on disk; Boltz PDBs use `HIE`/`HID`
-  residue names that Rosetta rejects, so `tm_rosetta_features.clean_pdb` maps
-  them back to `HIS` before scoring.
-- ThermoMPNN is run from a local clone of the upstream repo (`analysis/` on
-  `sys.path`); `esmfold2` already satisfies its deps (torch/omegaconf/biopython).
-  Full 77-protein site-saturation takes ~2 min on one GPU.
-
-Run compute-heavy embedding on GPU; the sklearn ranking/analysis is single-thread
-friendly (`OMP_NUM_THREADS=1`).
+* **`score_tm_v2.py` (`--mode seq`):** Python env with `torch`, `transformers`, `esm`, `joblib`, `pandas`, `scikit-learn` (e.g. `ppi_dev/.venv` or `agsolp-esmc`), with local HF cache for `biohub/ESMC-600M` and `biohub/ESMC-300M` (`HF_HUB_OFFLINE=1` default). Optionally invokes `/home/yoava/miniconda3/envs/nanomelt/bin/nanomelt` for VHHs (skip with `--no-nanomelt`).
+* **`score_tm_v2.py` (`--mode full`):** Additionally invokes `/home/yoava/miniconda3/envs/esmfold2/bin/python` (ThermoMPNN) and `/home/yoava/software/rosetta/source/bin/rosetta_scripts.default.linuxgccrelease` (`ref2015`, parallel CPU pool). Pass `--pdb-dir` with pre-folded monomer PDBs (`<name>.pdb` or `<sha256>.pdb`).
